@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Módulo 1.1: Estructura SEO On-Page -->
+  <title>Enchiladas de la Huasteca | Auténtico Sabor Huasteco a Domicilio</title>
+  <meta name="description" content="Compra las auténticas Enchiladas de la Huasteca: tomate, chile seco, ajonjolí, verdes y cecina tradicional. Pedidos en línea con envío rápido en Huejutla, Hidalgo.">
+  <meta name="keywords" content="enchiladas de la huasteca, enchiladas huastecas a domicilio, comida tipica huejutla, enchiladas de chile seco, enchiladas de ajonjoli, enchiladas verdes, enchiladas de tomate">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://enchiladasdelahuasteca.com.mx/">
+
+  <!-- Open Graph / Redes Sociales -->
+  <meta property="og:title" content="Enchiladas de la Huasteca | Tienda Oficial">
+  <meta property="og:description" content="Receta tradicional de la Huasteca Hidalguense recién hecha hasta tu puerta.">
+  <meta property="og:type" content="website">
+
+  <!-- Módulo 2.2: Google Analytics 4 (GA4) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-HUASTECA26"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-HUASTECA26');
+  </script>
+
+  <!-- Módulo 2.1: SDK Oficial de PayPal (Modo Sandbox / Pruebas en MXN) -->
+  <script src="https://www.paypal.com/sdk/js?client-id=sb&currency=MXN"></script>
+
+  <!-- Módulo 1.3: Schema.org LocalBusiness -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "name": "Enchiladas de la Huasteca",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Huejutla de Reyes",
+      "addressRegion": "Hidalgo",
+      "addressCountry": "MX"
+    },
+    "servesCuisine": "Comida Tradicional Huasteca"
+  }
+  </script>
+
+  <style>
+    :root { --primary: #b91c1c; --secondary: #15803d; --accent: #d97706; --dark: #1f2937; --light: #fefce8; }
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', system-ui, sans-serif; }
+    body { background: #fffbeb; color: var(--dark); line-height: 1.6; }
+    header { background: var(--primary); color: white; padding: 1rem 5%; position: sticky; top: 0; z-index: 100; display: flex; justify-content: space-between; align-items: center; box-shadow: 0 2px 10px rgba(0,0,0,0.2); }
+    nav a { color: white; text-decoration: none; margin-left: 1.2rem; font-weight: 600; font-size: 0.95rem; }
+    nav a:hover { text-decoration: underline; }
+    .cart-btn { background: var(--accent); border: none; color: white; padding: 0.5rem 1rem; border-radius: 6px; cursor: pointer; font-weight: bold; }
+    .hero { background: linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.65)), url('https://images.unsplash.com/photo-1534352956036-cd81e27dd615?auto=format&fit=crop&w=1200&q=80') center/cover; color: white; text-align: center; padding: 4.5rem 1.5rem; }
+    .hero h1 { font-size: 2.5rem; margin-bottom: 1rem; }
+    .hero p { font-size: 1.15rem; max-width: 700px; margin: 0 auto 1.5rem; }
+    .btn { display: inline-block; background: var(--secondary); color: white; padding: 0.75rem 1.5rem; border-radius: 8px; text-decoration: none; font-weight: bold; border: none; cursor: pointer; }
+    section { padding: 3.5rem 5%; max-width: 1200px; margin: auto; }
+    h2 { color: var(--primary); font-size: 1.9rem; margin-bottom: 1.5rem; border-bottom: 3px solid var(--accent); display: inline-block; padding-bottom: 0.3rem; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.5rem; }
+    .card { background: white; border-radius: 12px; overflow: hidden; box-shadow: 0 4px 12px rgba(0,0,0,0.08); display: flex; flex-direction: column; justify-content: space-between; }
+    .card img { width: 100%; height: 200px; object-fit: cover; }
+    .card-body { padding: 1.25rem; }
+    .card h3 { color: var(--dark); margin-bottom: 0.5rem; font-size: 1.1rem; }
+    .price { font-size: 1.25rem; font-weight: bold; color: var(--secondary); margin: 0.5rem 0; }
+    .stock { font-size: 0.85rem; color: #6b7280; margin-bottom: 0.8rem; }
+    .social-share { margin-top: 0.8rem; display: flex; gap: 0.4rem; flex-wrap: wrap; }
+    .social-share button { font-size: 0.75rem; padding: 0.3rem 0.5rem; border: 1px solid #d1d5db; border-radius: 4px; background: #f9fafb; cursor: pointer; }
+    .blog-card { background: white; padding: 1.5rem; border-radius: 10px; border-left: 5px solid var(--primary); box-shadow: 0 2px 8px rgba(0,0,0,0.06); }
+    .itil-box, .meet-box { background: white; padding: 2rem; border-radius: 12px; box-shadow: 0 4px 12px rgba(0,0,0,0.08); }
+    input, select, textarea { width: 100%; padding: 0.7rem; margin: 0.5rem 0 1rem; border: 1px solid #d1d5db; border-radius: 6px; }
+    .modal { display: none; position: fixed; inset: 0; background: rgba(0,0,0,0.6); z-index: 200; justify-content: center; align-items: center; }
+    .modal-content { background: white; padding: 2rem; border-radius: 12px; width: 92%; max-width: 520px; max-height: 90vh; overflow-y: auto; }
+    .sandbox-badge { background: #eff6ff; border: 1px solid #93c5fd; color: #1e40af; padding: 0.6rem; border-radius: 6px; font-size: 0.85rem; margin-bottom: 1rem; }
+    .whatsapp-float { position: fixed; bottom: 20px; right: 20px; background: #25d366; color: white; padding: 0.9rem 1.2rem; border-radius: 50px; font-weight: bold; text-decoration: none; box-shadow: 0 4px 12px rgba(0,0,0,0.25); z-index: 150; }
+    footer { background: var(--dark); color: #e5e7eb; text-align: center; padding: 2rem 5%; margin-top: 2rem; }
+    footer a { color: #fbbf24; margin: 0 0.6rem; text-decoration: none; }
+  </style>
+</head>
+<body>
+
+  <!-- Navegación -->
+  <header>
+    <div><strong>🌮 Enchiladas de la Huasteca</strong></div>
+    <nav>
+      <a href="#tienda">Tienda</a>
+      <a href="#blog">Blog Huasteco</a>
+      <a href="#eventos">Webconference</a>
+      <a href="#soporte-itil">Mesa de Ayuda (ITIL)</a>
+      <button class="cart-btn" onclick="openCart()">🛒 Carrito (<span id="cart-count">0</span>)</button>
+    </nav>
+  </header>
+
+  <!-- Hero Principal con H1 SEO -->
+  <div class="hero">
+    <h1>Auténticas Enchiladas de la Huasteca: Tradición en cada bocado</h1>
+    <p>Elaboradas al momento con tortilla recién hecha, salsas de tomate, chile seco, verdes y ajonjolí, acompañadas de cecina huasteca y queso de aro.</p>
+    <a href="#tienda" class="btn">Ordenar Enchiladas Ahora</a>
+  </div>
+
+  <!-- Módulo 2.1: Tienda Virtual con Imágenes Reales -->
+  <section id="tienda">
+    <h2>Catálogo de Enchiladas y Paquetes</h2>
+    <div style="margin-bottom: 1.5rem;">
+      <strong>Filtrar Categoría:</strong>
+      <button onclick="filterProducts('all')" style="padding:5px 10px; margin-left:5px;">Todas</button>
+      <button onclick="filterProducts('tradicional')" style="padding:5px 10px;">Tradicionales</button>
+      <button onclick="filterProducts('familiar')" style="padding:5px 10px;">Paquetes Familiares</button>
+    </div>
+
+    <div class="grid" id="product-list">
+      <!-- Producto 1: Tomate -->
+      <article class="card" data-cat="tradicional">
+        <img src="tomate.jpeg" alt="Plato de enchiladas de tomate estilo tradicional huasteco con queso fresco" title="Enchiladas de Tomate Tradicionales" loading="lazy">
+        <div class="card-body">
+          <h3>Enchiladas de Tomate</h3>
+          <p>Orden de 5 enchiladas bañadas en salsa fresca de tomate criollo, cubiertas con queso de aro rallado y cebolla.</p>
+          <div class="price">$85.00 MXN</div>
+          <div class="stock">Inventario disponible: <span id="stock-1">25</span> órdenes</div>
+          <button class="btn" onclick="addToCart(1, 'Enchiladas de Tomate', 85)">Agregar al Carrito</button>
+          <div class="social-share">
+            <button onclick="shareProduct('Enchiladas de Tomate')">WhatsApp</button>
+            <button onclick="shareProduct('Enchiladas de Tomate')">Facebook</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- Producto 2: Chile Seco -->
+      <article class="card" data-cat="tradicional">
+        <img src="seco.jpeg" alt="Plato de enchiladas de chile seco con cecina asada y queso de aro" title="Enchiladas de Chile Seco con Cecina" loading="lazy">
+        <div class="card-body">
+          <h3>Enchiladas de Chile Seco</h3>
+          <p>Orden de 5 enchiladas en salsa roja de chile seco artesanal, queso fresco y acompañadas de cecina de la región.</p>
+          <div class="price">$95.00 MXN</div>
+          <div class="stock">Inventario disponible: <span id="stock-2">20</span> órdenes</div>
+          <button class="btn" onclick="addToCart(2, 'Enchiladas de Chile Seco', 95)">Agregar al Carrito</button>
+          <div class="social-share">
+            <button onclick="shareProduct('Enchiladas de Chile Seco')">WhatsApp</button>
+            <button onclick="shareProduct('Enchiladas de Chile Seco')">Facebook</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- Producto 3: Verdes -->
+      <article class="card" data-cat="tradicional">
+        <img src="verdes.jpeg" alt="Plato de enchiladas verdes con salsa de tomatillo y queso de aro" title="Enchiladas Verdes Huastecas" loading="lazy">
+        <div class="card-body">
+          <h3>Enchiladas Verdes</h3>
+          <p>Orden de 5 enchiladas con salsa de tomatillo verde y chile serrano, espolvoreadas con abundante queso de aro.</p>
+          <div class="price">$85.00 MXN</div>
+          <div class="stock">Inventario disponible: <span id="stock-3">22</span> órdenes</div>
+          <button class="btn" onclick="addToCart(3, 'Enchiladas Verdes', 85)">Agregar al Carrito</button>
+          <div class="social-share">
+            <button onclick="shareProduct('Enchiladas Verdes')">WhatsApp</button>
+            <button onclick="shareProduct('Enchiladas Verdes')">Facebook</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- Producto 4: Ajonjolí -->
+      <article class="card" data-cat="tradicional">
+        <img src="anjonjoli.jpeg" alt="Plato de enchiladas de ajonjolí dorado tradicional de Huejutla" title="Enchiladas de Ajonjolí Artesanales" loading="lazy">
+        <div class="card-body">
+          <h3>Enchiladas de Ajonjolí</h3>
+          <p>Receta ancestral con pasta y espolvoreado de ajonjolí tostado en comal, acompañadas de frijoles y queso fresco.</p>
+          <div class="price">$90.00 MXN</div>
+          <div class="stock">Inventario disponible: <span id="stock-4">15</span> órdenes</div>
+          <button class="btn" onclick="addToCart(4, 'Enchiladas de Ajonjolí', 90)">Agregar al Carrito</button>
+          <div class="social-share">
+            <button onclick="shareProduct('Enchiladas de Ajonjolí')">WhatsApp</button>
+            <button onclick="shareProduct('Enchiladas de Ajonjolí')">Facebook</button>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Módulo 2.1: Blog Optimizado SEO -->
+  <section id="blog">
+    <h2>Blog Gastronómico de la Huasteca</h2>
+    <div class="grid">
+      <article class="blog-card">
+        <h3>Variedades y Tradición de las Enchiladas en Huejutla</h3>
+        <p>Conoce la diferencia entre las de tomate, chile seco, verdes y ajonjolí, preparadas con el orgullo de la Huasteca Hidalguense.</p>
+        <div class="social-share">
+          <button onclick="shareProduct('Artículo: Variedades Huastecas')">Compartir X</button>
+          <button onclick="shareProduct('Artículo: Variedades Huastecas')">Compartir FB</button>
+        </div>
+      </article>
+      <article class="blog-card">
+        <h3>El Secreto del Queso de Aro y la Cecina Huasteca</h3>
+        <p>Por qué los ingredientes locales de Huejutla hacen que este platillo sea único en todo México.</p>
+        <div class="social-share">
+          <button onclick="shareProduct('Artículo: Ingredientes Huastecos')">Compartir X</button>
+          <button onclick="shareProduct('Artículo: Ingredientes Huastecos')">Compartir FB</button>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Módulo 2.3: Canal de Comunicación y Webconferences -->
+  <section id="eventos">
+    <h2>Cotización de Banquetes vía Webconference</h2>
+    <div class="meet-box">
+      <p>¿Organizas un evento empresarial o familiar? Agenda una videollamada directa con nuestro equipo mediante <strong>Google Meet / Zoom</strong> para personalizar tu pedido masivo.</p>
+      <br>
+      <a href="https://meet.google.com/new" target="_blank" class="btn" style="background:#1d4ed8;">🎥 Iniciar Sala de Webconference (Google Meet)</a>
+    </div>
+  </section>
+
+  <!-- Módulo 4 (5.2): Mesa de Ayuda / Soporte ITIL -->
+  <section id="soporte-itil">
+    <h2>Mesa de Ayuda y Soporte al Cliente (Marco ITIL)</h2>
+    <div class="itil-box">
+      <p>Registra un incidente o solicitud de servicio. Nuestro sistema asigna prioridad automática conforme al ciclo de vida ITIL.</p>
+      <form onsubmit="submitTicket(event)">
+        <label>Nombre del Cliente:</label>
+        <input type="text" id="ticket-name" required placeholder="Ej. María Hernández">
+        <label>Categoría del Incidente / Solicitud:</label>
+        <select id="ticket-cat">
+          <option value="P1 - Falla en Pago o Pedido Urgente">P1 (Alta) - Problema con pago o pedido en curso</option>
+          <option value="P2 - Modificación de Dirección / Envío">P2 (Media) - Cambio en entrega a domicilio</option>
+          <option value="P3 - Consulta General / Facturación">P3 (Baja) - Solicitud de factura o información</option>
+        </select>
+        <label>Descripción detallada:</label>
+        <textarea id="ticket-desc" rows="3" required placeholder="Describe tu problema o solicitud..."></textarea>
+        <button type="submit" class="btn">Generar Ticket ITIL</button>
+      </form>
+      <div id="ticket-result" style="margin-top:1rem; font-weight:bold; color:var(--secondary);"></div>
+    </div>
+  </section>
+
+  <!-- Modal Carrito con PayPal Sandbox Real -->
+  <div class="modal" id="cart-modal">
+    <div class="modal-content">
+      <h3>Tu Pedido - Enchiladas de la Huasteca</h3>
+      <div id="cart-items" style="margin:1rem 0;"></div>
+      <p style="font-size:1.2rem;"><strong>Total a Pagar: $<span id="cart-total">0</span>.00 MXN</strong></p>
+      <hr style="margin:1rem 0;">
+
+      <label>Dirección de Entrega en Huejutla:</label>
+      <input type="text" id="delivery-address" placeholder="Calle, Colonia, Huejutla de Reyes, Hgo." value="Col. Centro, Huejutla de Reyes, Hgo.">
+
+      <div class="sandbox-badge">
+        <strong>💳 Pasarela PayPal Sandbox Activa:</strong> Haz clic en el botón oficial de PayPal abajo para abrir la pasarela de pago en modo pruebas (MXN).
+      </div>
+
+      <!-- Contenedor oficial de botones PayPal -->
+      <div id="paypal-button-container"></div>
+
+      <button onclick="closeCart()" style="width:100%; padding:0.7rem; margin-top:0.8rem; border:1px solid #ccc; border-radius:6px; cursor:pointer;">Cerrar Carrito</button>
+    </div>
+  </div>
+
+  <!-- Botón Flotante WhatsApp -->
+  <a href="https://wa.me/527710000000?text=Hola,%20quiero%20hacer%20un%20pedido%20de%20Enchiladas%20de%20la%20Huasteca" target="_blank" class="whatsapp-float">💬 Pedidos y Soporte WhatsApp</a>
+
+  <!-- Footer con Redes Sociales Corporativas -->
+  <footer>
+    <p><strong>Enchiladas de la Huasteca</strong> - Huejutla de Reyes, Hidalgo, México.</p>
+    <p style="margin:0.5rem 0;">
+      <a href="https://facebook.com" target="_blank">Facebook Oficial</a> |
+      <a href="https://instagram.com" target="_blank">Instagram</a> |
+      <a href="https://tiktok.com" target="_blank">TikTok</a> |
+      <a href="sitemap.xml" target="_blank">Sitemap XML</a> |
+      <a href="robots.txt" target="_blank">Robots.txt</a>
+    </p>
+    <p style="font-size:0.85rem; color:#9ca3af;">Proyecto Integral - Gestiones Tecnológicas Empresariales | Ingeniería en Sistemas Computacionales (IT Huejutla)</p>
+  </footer>
+
+  <script>
+    let cart = [];
+    const stocks = { 1: 25, 2: 20, 3: 22, 4: 15 };
+
+    function filterProducts(cat) {
+      document.querySelectorAll('#product-list .card').forEach(card => {
+        card.style.display = (cat === 'all' || card.dataset.cat === cat) ? 'flex' : 'none';
+      });
+    }
+
+    function addToCart(id, name, price) {
+      if (stocks[id] <= 0) { alert('Sin inventario disponible'); return; }
+      stocks[id]--;
+      document.getElementById('stock-' + id).innerText = stocks[id];
+      const existing = cart.find(i => i.id === id);
+      if (existing) existing.qty++;
+      else cart.path = cart.push({ id, name, price, qty: 1 });
+      updateCartUI();
+      if (typeof gtag === 'function') gtag('event', 'add_to_cart', { currency: 'MXN', value: price });
+    }
+
+    function getCartTotal() {
+      return cart.reduce((acc, i) => acc + (i.price * i.qty), 0);
+    }
+
+    function updateCartUI() {
+      document.getElementById('cart-count').innerText = cart.reduce((acc, i) => acc + i.qty, 0);
+      const container = document.getElementById('cart-items');
+      container.innerHTML = cart.length === 0 ? '<p>El carrito está vacío. Agrega tus enchiladas primero.</p>' :
+        cart.map(i => `<p>• ${i.name} x${i.qty} — <strong>$${i.price * i.qty}.00 MXN</strong></p>`).join('');
+      document.getElementById('cart-total').innerText = getCartTotal();
+    }
+
+    function openCart() {
+      document.getElementById('cart-modal').style.display = 'flex';
+      renderPayPalButtons();
+    }
+
+    function closeCart() {
+      document.getElementById('cart-modal').style.display = 'none';
+    }
+
+    function renderPayPalButtons() {
+      const container = document.getElementById('paypal-button-container');
+      container.innerHTML = '';
+      if (cart.length === 0) return;
+
+      if (typeof paypal !== 'undefined') {
+        paypal.Buttons({
+          style: { layout: 'vertical', color: 'gold', shape: 'rect', label: 'paypal' },
+          createOrder: function(data, actions) {
+            const total = getCartTotal().toFixed(2);
+            return actions.order.create({
+              purchase_units: [{
+                description: 'Pedido Enchiladas de la Huasteca',
+                amount: { currency_code: 'MXN', value: total }
+              }]
+            });
+          },
+          onApprove: function(data, actions) {
+            return actions.order.capture().then(function(details) {
+              const addr = document.getElementById('delivery-address').value || 'Huejutla de Reyes';
+              alert(`✅ ¡Pago Aprobado con PayPal!
+
+ID Transacción: ${details.id}
+Cliente: ${details.payer.name.given_name}
+Total Pagado: $${getCartTotal()}.00 MXN
+Envío a: ${addr}
+Tiempo estimado (SLA): 35 minutos.`);
+              if (typeof gtag === 'function') gtag('event', 'purchase', { transaction_id: details.id, currency: 'MXN', value: getCartTotal() });
+              cart = [];
+              updateCartUI();
+              closeCart();
+            });
+          },
+          onError: function(err) {
+            alert('Nota: Asegúrate de tener conexión a internet para cargar el botón oficial de PayPal.');
+          }
+        }).render('#paypal-button-container');
+      } else {
+        container.innerHTML = '<p style="color:red;">Conéctate a internet para cargar el botón oficial de PayPal.</p>';
+      }
+    }
+
+    function shareProduct(title) {
+      alert('Enlace copiado para compartir en redes sociales: ' + title + ' - https://enchiladasdelahuasteca.com.mx');
+    }
+
+    function submitTicket(e) {
+      e.preventDefault();
+      const ticketId = 'INC-' + Math.floor(1000 + Math.random() * 9000);
+      const cat = document.getElementById('ticket-cat').value;
+      document.getElementById('ticket-result').innerText =
+        `✅ Ticket ${ticketId} registrado bajo marco ITIL (${cat}). Un ingeniero de soporte te atenderá en breve.`;
+      e.target.reset();
+    }
+  </script>
+</body>
+</html>

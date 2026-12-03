@@ -1,0 +1,7 @@
+User-agent: *
+Disallow: /wp-admin/
+Disallow: /carrito/
+Disallow: /finalizar-compra/
+Allow: /
+
+Sitemap: https://enchiladasdelahuasteca.com.mx/sitemap.xml
